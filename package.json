@@ -22,7 +22,7 @@
     "embla-carousel-autoplay": "^8.2.1",
     "embla-carousel-react": "^8.1.6",
     "lucide-react": "^0.406.0",
-    "next": "^15.0.3",
+    "next": "15.0.7",
     "punycode": "^2.3.1",
     "react": "^18",
     "react-confetti": "^6.1.0",
